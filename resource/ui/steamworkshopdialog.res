@@ -1,13 +1,38 @@
-
+#base "ui2/leadbg.res"
 "Resource/SteamWorkshopDialog.res"
 {
+		"BackgroundEffect"
+		{
 
+        "BGParticle1"
+		{
+            "drawcolor"                 "255 255 255 100"
+        }
+        "BGParticle2"
+        {
+            "drawcolor"                 "0 0 0 100"
+        }
+        "BGImage1"
+        {
+            "drawcolor"                "255 255 255 100"
+        }
+        "BGImage2"
+        {
+            "drawcolor"                 "255 255 255 100"
+        }
+        "BGSplit0"
+        {
+            "drawcolor"                 "0 0 0 100"
+        }
+
+    }
 	"bg"
 	{
 		"ControlName"			"ImagePanel"
 		"fieldName"				"bg"
 		"ypos"					"0"
-		"fillcolor"				"71 71 71 255"
+		
+		"fillcolor"				"0 0 0 255"
 		"enabled"				"1"
 		"scaleimage"			"1"
 		"wide"	"f0"
@@ -21,13 +46,13 @@
 		xPos					0
 		yPos					rs1
 		wide					p0.5
-		tall					25	
+		tall					20	
 		"zpos"	"80"
 		font					"HudFontSmallishBold"
 		fgcolor_override			"255 255 255 255"
 		labelText				"Join the Discord Server for more info! Click here."
 		textAlignment			center
-		"bgcolor_override"	"0 0 0 150"
+		"bgcolor_override"	"FragPanelTransparentDark60"
 	}
 	"discord2"		
 	{
@@ -36,13 +61,13 @@
 		xPos					0+p0.5
 		yPos					rs1
 		wide					p0.5
-		tall					25	
+		tall					20	
 		"zpos"	"80"
 		font					"HudFontSmallishBold"
 		fgcolor_override			"255 255 255 255"
 		labelText				"Found a bug? Need help? Click here."
 		textAlignment			center
-		"bgcolor_override"	"0 0 0 150"
+		"bgcolor_override"	"FragPanelTransparentDark60"
 	}	
 
 	"discordurl"
@@ -146,9 +171,9 @@
 			"actionsignallevel"	"2"
 			"textinsetx"	"40"
 			xPos					cs-0.5
-			yPos					30
+			yPos					20
 			wide					120
-			tall					20
+			tall					30
 			"zpos"					"2000"
 			"labelText"		"Home Server"
 			"command"		"engine toggle cl_mainmenu_safemode; wait 5; exec user/server"	
@@ -170,15 +195,15 @@
 		ControlName				Label
 		FieldName				"yoursvicon"
 		xPos					cs-0.5-50
-		yPos					30
+		yPos					20
 		wide					20
-		tall					20	
+		tall					30	
 		"zpos"	"80"
-		font					"scoreboardmedium"
+		font					"HudFontMediumSecondary"
 		fgcolor_override			"255 255 255 255"
 		labelText				"ȫ"
 		textAlignment			center
-		"bgcolor_override"	"0 0 0 150"
+		"bgcolor_override"	"FragPanelTransparentDark60"
 	}		
 				"Buttons"
 					{
@@ -948,7 +973,7 @@
 		"ControlName"		"CexLabel"
 		"fieldName"		"ChatLabel"
 		"xpos"		"0"
-		"ypos"		"1000"
+		"ypos"		"1900"
 		"zpos"		"111"
 		"wide"		"24"
 		"tall"		"o1"
@@ -956,5 +981,126 @@
 		"textAlignment"		"center"
 		"fgcolor_override"		"ItemAttribPositive"
 		"font"					"ItemFontNameLarge"		
+	}		
+	
+	"master7"
+	{
+		"ControlName"		"cexLabel"
+		"fieldName"		"master7"
+		"xpos"		"0"
+		"ypos"		"1360"
+		"zpos"		"900"
+		"wide"		"p1"
+		"tall"		"20"
+		"font"	"Killfeed"
+		"textAlignment"	"center"
+		"labelText"		"Backpack.TF Extensions Stuff (via tampermonkey) rmbr to allow comand execution on adv settings"
+		"bgcolor_override"	"ItemAttribLevel"
+		"fgcolor_override"	"QuestMap_BGImages"
+	}		
+	"master7lave1"
+	{
+		"ControlName"		"URLLabel"
+		"fieldName"		"master7lave1"
+		"xpos"		"0"
+		"ypos"		"1380"
+		"zpos"		"900"
+		"wide"		"p1"
+		"tall"		"40"
+		"font"	"Killfeed2"
+		"textAlignment"	"center"
+		"labelText"		"backpack tf misc extensions"
+		"URLText"		"https://github.com/NetroScript/backpack.tf-miscellaneous-extensions"
+		"border"		"StoreFreeTrialBorder"
+	}		
+	"master8lave1"
+	{
+		"ControlName"		"URLLabel"
+		"fieldName"		"master8lave1"
+		"xpos"		"0"
+		"ypos"		"1420"
+		"zpos"		"900"
+		"wide"		"p1"
+		"tall"		"40"
+		"font"	"Killfeed2"
+		"textAlignment"	"center"
+		"labelText"		"Steam trade offer enhancer"
+		"URLText"		"https://github.com/juliarose/steam-trade-offer-enhancer"
+		"border"		"StoreFreeTrialBorder"
+	}		
+	"master9lave1"
+	{
+		"ControlName"		"URLLabel"
+		"fieldName"		"master9lave1"
+		"xpos"		"0"
+		"ypos"		"1460"
+		"zpos"		"900"
+		"wide"		"p1"
+		"tall"		"40"
+		"font"	"Killfeed2"
+		"textAlignment"	"center"
+		"labelText"		"BP.TF TF Premium Sales Finder"
+		"URLText"		"https://github.com/juliarose/backpack.tf-premium-sales-finder"
+		"border"		"StoreFreeTrialBorder"
+	}	
+	"master10lave1"
+	{
+		"ControlName"		"URLLabel"
+		"fieldName"		"master10lave1"
+		"xpos"		"0"
+		"ypos"		"1500"
+		"zpos"		"900"
+		"wide"		"p1"
+		"tall"		"40"
+		"font"	"Killfeed2"
+		"textAlignment"	"center"
+		"labelText"		"TF2 History Bastard"
+		"URLText"		"https://naknak.net/tf2/historybastard/"
+		"border"		"StoreFreeTrialBorder"
+	}	
+	"master11lave1"
+	{
+		"ControlName"		"URLLabel"
+		"fieldName"		"master11lave1"
+		"xpos"		"0"
+		"ypos"		"1540"
+		"zpos"		"900"
+		"wide"		"p1"
+		"tall"		"40"
+		"font"	"Killfeed2"
+		"textAlignment"	"center"
+		"labelText"		"Premium History Links"
+		"URLText"		"https://github.com/mninc/premium-history-links"
+		"border"		"StoreFreeTrialBorder"
+	}	
+	"master12lave1"
+	{
+		"ControlName"		"URLLabel"
+		"fieldName"		"master121lave1"
+		"xpos"		"0"
+		"ypos"		"1580"
+		"zpos"		"900"
+		"wide"		"p1"
+		"tall"		"40"
+		"font"	"Killfeed2"
+		"textAlignment"	"center"
+		"labelText"		"Steam Economy Enhancer"
+		"URLText"		"https://github.com/Nuklon/Steam-Economy-Enhancer"
+		"border"		"StoreFreeTrialBorder"
+	}	
+	"master13lave1"
+	{
+		"ControlName"		"URLLabel"
+		"fieldName"		"master131lave1"
+		"xpos"		"0"
+		"ypos"		"1620"
+		"zpos"		"900"
+		"wide"		"p1"
+		"tall"		"40"
+		"font"	"Killfeed2"
+		"textAlignment"	"center"
+		"labelText"		"Steam Detective"
+		"URLText"		"https://gitlab.com/carbonwind/steamdetective"
+		"border"		"StoreFreeTrialBorder"
 	}		
 }}

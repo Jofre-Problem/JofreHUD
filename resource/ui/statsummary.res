@@ -27,7 +27,7 @@
 					{
 					"ControlName""ImagePanel"
 					"fieldName""LogoImage"
-					"xpos""rs1"
+					"xpos""rs1-20"
 					"ypos""rs1-36"
 					"wide""280"
 					"tall""o1"
@@ -51,7 +51,7 @@
 					{
 					"ControlName""ImagePanel"
 					"fieldName""LogoImage"
-					"xpos""rs1"
+					"xpos""rs1-20"
 					"ypos""rs1-36"
 					"wide""280"
 					"tall""o1"
@@ -388,9 +388,10 @@
 		"ControlName"		"Button"
 		"fieldName"			"ResetStatsButton"
 		"xpos"				"9999"
+		"alpha" "0"
 	}
 	"CloseButton" 
-	{
+	{	"alpha" "220"
 		"ControlName"		"Button"
 		"fieldName"		"CloseButton"
 		"xpos"			"0"

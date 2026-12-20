@@ -1,5 +1,5 @@
 	#base "../../../../cfg/jofrehud/hud_friendslist.txt"
-//	#base "extras/mainmenu.res"
+	#base "extras/mainmenu.res"
 	#base "customizations/#customization_menu/hud_customization.res"
 //	#base "ui3/vguipreload.res"
 	#base "ui2/+motd_main_only.res"
@@ -81,7 +81,7 @@
         "proportionaltoparent"      "0"
         "visible"                   "1"
         "enabled"                   "1"
-
+		"mouseInputEnabled" "0"
         "BGParticle1"
         {
             "ControlName"               "ImagePanel"
@@ -1064,7 +1064,7 @@
 		"fieldname"		"FriendsContainerv2"
 		"xpos"			"cs-0.5"
 		"ypos"			"25"
-		"zpos"			"10"
+		"zpos"			"1000"
 		"wide"			"250"
 		"tall"			"433"
 		"visible"		"1"
@@ -1076,7 +1076,7 @@
 		"ControlName"	"ImagePanel"
 		"fieldName"		"LogoButtons"
 		"xpos"			"-35"
-		"ypos" 			"cS-0.5-35+17"
+		"ypos" 			"cs-0.5-35+17"
 		"zpos"			"299"
 		"wide"			"320"
 		"tall"			"320"

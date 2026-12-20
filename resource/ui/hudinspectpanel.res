@@ -1,7 +1,7 @@
 "Resource/UI/HudInspectPanel.res"
 {	
 
-	
+	 
 	"itempanel"
 	{
 	//	pin_to_sibling "anchor"

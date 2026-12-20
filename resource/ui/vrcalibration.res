@@ -3,14 +3,7 @@
 
 	"NextButton"
 	{
-		"ControlName"	"CExButton"
-		"fieldName"		"NextButton"
-		"xpos"			"c-90"
-		"ypos"			"380"
-		"wide"			"80"
-		"tall"			"25"
-		"textAlignment"	"center"
-		"Command"		"adjust_next"
+		"alpha" "0"
 	}
 
 	"CloseButton"

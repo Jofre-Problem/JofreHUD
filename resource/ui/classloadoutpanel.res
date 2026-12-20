@@ -788,61 +788,120 @@
 		}
 	}					
 											
-	"class_loadout_panel"
-	{
-		"ControlName"	"Frame"
-		"fieldName"		"class_loadout_panel"
-		"xpos"			"0"
-		"ypos"			"0"
-		zpos 2
-		"wide"			"p0.93"
-		"visible"		"1"
-		"enabled"		"1"
-		"settitlebarvisible"	"0"
-		"PaintBackgroundType"	"0"
-		"bgcolor_override"	"16 16 16 150"
-		"infocus_bgcolor_override" "16 16 16 150"
-		"outoffocus_bgcolor_override" "16 16 16 150"
-		tall 480
-		"item_xpos_offcenter_a"	"-360"//"-420"
-		"item_xpos_offcenter_b"	"265"//"280"
-		"item_ypos"		"67"
-		"item_ydelta"	"76"
-		"item_mod_wide"	"40"
-		
-		"item_backpack_offcenter_x"		"0"
-		"item_backpack_xdelta"			"0"
-		"item_backpack_ydelta"			"0"
+    "class_loadout_panel"
+    {
+        "bgcolor_override"                  "0 0 0 255"
+        "infocus_bgcolor_override"          "0 0 0 255"
+        "outoffocus_bgcolor_override"       "0 0 0 255"
+			
+        "item_xpos_offcenter_a"             "0"
+        "item_xpos_offcenter_b"             "0"
+        "item_mod_wide"                     "0"
+        "item_ydelta"                       "80"
+        "item_ypos"                         "40"
+       // "item_backpack_offcenter_x"		"0"
 
-		"button_xpos_offcenter"	"175"		
-		"button_ypos"	"85"
-		"button_ydelta"	"80"
-		"button_override_delete_xpos" "0"
+			"referencepinner"							
+			{   "ControlName"    "imagepanel"
+            "fieldName" "referencepinner"
+			"wide"            "5"  
+            "tall"            "20" 		 "proportionaltoparent"    "1"
+    		"xpos"            "RS1"
+   			"ypos"            "110"
+			zpos 1111 
+			bgcolor_override "0 0 0 200"
+            "fillcolor" "hudblack"
+            "paintBackground" "1"
+			mouseinputenabled 0
+
+			}
 			"presetpinnermodelpanel0"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
-			fieldName "presetpinnermodelpanel0"
-    		"xpos"            "0+p0.791"
-   			"ypos"            "134-P0.001+33+6"  
+			// Arma Primaria 1
+            fieldName "presetpinnermodelpanel0"
+    		"xpos"            "1"
+   			"ypos"            "0"  
+            "pin_to_sibling" "referencepinner"
+        "pin_corner_to_sibling"         "PIN_CENTER_TOP"
+        "pin_to_sibling_corner"         "PIN_CENTER_BOTTOM" 
 			}	
 
 			"presetpinnermodelpanel1"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
 			fieldName "presetpinnermodelpanel1"
-    		"xpos"            "0+p0.791"
-   			"ypos"            "134-P0.002+152+33+7"
-   	
+    		"xpos"            "0"
+   			"ypos"            "160" 
+			"pin_to_sibling" "presetpinnermodelpanel0"
+        "pin_corner_to_sibling"         "PIN_CENTER_TOP"
+        "pin_to_sibling_corner"         "PIN_CENTER_BOTTOM" 
 			}	
 			"presetpinnermodelpanel2"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
 			fieldName "presetpinnermodelpanel2"
-    		"xpos"            "0+p0.791"
-   			"ypos"            "134-P0.001+152+152+35+6"
-   		
+    		"xpos"            "0"
+   			"ypos"            "160" 
+			"pin_to_sibling" "presetpinnermodelpanel1"
+        "pin_corner_to_sibling"         "PIN_CENTER_TOP"
+        "pin_to_sibling_corner"         "PIN_CENTER_BOTTOM" 	
 			}	
 			"presetpinnermodelpanel3"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
 			fieldName "presetpinnermodelpanel3"
     		"xpos"            "0+p0.791"
    			"ypos"            "134-P0.001+152+152+152+3"  
 			}	
+			"presetpinnermodelpanel7"							{   "ControlName"    "editablePanel"
+			"wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
+			fieldName "presetpinnermodelpanel7"
+    		"xpos"            "rs1+240"
 
+   			"ypos"            "130"  
+			}	
+			"spywatch"							{   "ControlName"    "editablePanel"
+			"wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
+			fieldName "spywatch"
+    		"xpos"            "rs1+240"
 
+   			"ypos"            "cs-0.5"  
+			}		
+			"spywatch2"							{   "ControlName"    "editablePanel"
+			"wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
+			fieldName "spywatch2"
+    		"xpos"            "cs-0.5+20"
+
+   			"ypos"            "320"  			
+			}			
+			"spywatch3"							{   "ControlName"    "editablePanel"
+			"wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
+			fieldName "spywatch3"
+    		"xpos"            "cs-0.5+90"
+
+   			"ypos"            "320"  			
+			}							
+			"presetpinnermodelpanel8"							{   "ControlName"    "editablePanel"		 "proportionaltoparent"    "1"
+			fieldName "presetpinnermodelpanel8"
+    		"xpos"            "-120"
+			"wide" "0"
+			"tall" "0"
+   			"ypos"            "160" "pin_to_sibling" "presetpinnermodelpanel7"
+        "pin_corner_to_sibling"         "PIN_CENTER_TOP"
+        "pin_to_sibling_corner"         "PIN_CENTER_BOTTOM" 		
+			}	
+			"presetpinnermodelpanel9"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
+			fieldName "presetpinnermodelpanel9"
+    		"xpos"            "0"
+   			"ypos"            "160" "pin_to_sibling" "presetpinnermodelpanel8"
+        "pin_corner_to_sibling"         "PIN_CENTER_TOP"
+        "pin_to_sibling_corner"         "PIN_CENTER_BOTTOM" 		
+			}	
+			"canteenpinner"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
+			fieldName "canteenpinner"
+    		"xpos"            "cs-0.5+p0.01"
+   			"ypos"            "0+p0.8" 
+			}			
+			"presetpinnermodelpanel10"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
+			fieldName "presetpinnermodelpanel10"
+    		"xpos"            "0"
+   			"ypos"            "160" "pin_to_sibling" "presetpinnermodelpanel8"
+        "pin_corner_to_sibling"         "PIN_CENTER_TOP"
+        "pin_to_sibling_corner"         "PIN_CENTER_BOTTOM" 	
+			}						
 						"presetpinnermodelpanel11"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
 			fieldName "presetpinnermodelpanel11"
     		"xpos"            "0+p0.791"
@@ -862,62 +921,28 @@
 			fieldName "presetpinnermodelpanel14"
     		"xpos"            "0+80"
    			"ypos"            "134-P0.002+152+38"
-			}										
-		"modelpanels_kv"
-		{
-			"ControlName"	"CItemModelPanel"
-			"xpos"			"c-70"
-			"ypos"			"270"
-			"wide"			"120"
-			"tall"			"70"
-			"visible"		"0"
-			"bgcolor"		"QuestMap_BGImages"
-			"bgcolor_override"		"QuestMap_BGImages"
-			"noitem_textcolor"		"Tanlight"
-			"PaintBackgroundType"	"0"
-			"PaintBackground"	"0"
-			"paintborder"	"1"
-			"border"	"LoadoutItemPopupBorder"
-
-			"model_center_x"	"1"
-			"model_ypos"		"10"
-			"model_tall"		"45"
-			"model_wide"		"72"
-			"text_ypos"			"200" //254
-			"text_center"		"1"
-			"name_only"			"1"
-
-			"attriblabel"
-			{
-				"font"			"ItemFontAttribLarge"
-				"visible"		"0"
-			}
-			"namelabel"
-			{
-		//		"ypos" -55
 			}			
-		//	"itemmodelpanel"
-		//	{
-		//	"allow_rot"				"0"
-		//	model_rotate_yaw_speed	0
-		//	"model_xpos"	"-20"
-		//	"model_ypos"	"3"
-		//	"model_wide"	"58"		
-		////	"model_tall"	"34"	
-		//	"use_particle"			"1"	
-		//	"use_item_rendertarget" "1"	
-		//	"force_use_model"		"1"
-		//	"allow_rot"							"0"
-		//	}
 
+
+        "modelpanels_kv"
+        {
+            "wide"                          "160"
+            "tall"                          "79"
+		//jofrepin1
+            "itemmodelpanel"
+            { "use_particle" "1"
+                "inventory_image_type"      "1"
+            }
 			"modelpanel0"	
-			{		
+			{									"text_ypos"			"5"//"52"
+			"text_center"		"1"
+			"name_only"			"1"	
 
 			//	ControlName CItemModelPanel	
 				"use_item_rendertarget" "1"	
 				"force_use_model"		"1"
 		//	"model_wide"	"120"
-	
+				"use_particle" "1"
 			"itemmodelpanel"
 			{
 			"use_item_rendertarget" "1"	
@@ -950,7 +975,15 @@
 						ypos 20
 						
 					}						
-
+					"namelabel"
+					{
+						ControlName cexlabel
+						fieldName namelabel
+						 "proportionaltoparent"    "1"
+						zpos "-55"
+						"wide" "f0"
+						bgcolor_override "21 21 21 250"
+					}
 											
 					"is_strange_icon"
 					{
@@ -976,10 +1009,11 @@
 
 
 
-			}		
-
+			}	
 			"modelpanel1"
-			{				
+			{									"text_ypos"			"5"//"52"
+			"text_center"		"1"
+			"name_only"			"1"			
 						"itemmodelpanel"
 					{
 					"allow_rot"				"0"
@@ -1047,13 +1081,28 @@
 						ypos 2
 						scaleimage 1
 					}
+					"namelabel"
+					{
+						ControlName cexlabel
+						fieldName namelabel
+						 "proportionaltoparent"    "1"
+						zpos "-50"
+						"wide" "f0"
+						bgcolor_override "21 21 21 250"
+					}					
 				}
 
 
 
 			}			
 			"modelpanel2"
-			{				
+			{								"text_ypos"			"5"//"52"
+			"text_center"		"1"
+			"name_only"			"1"
+			"wide" "120"
+						// 1 hour trying to find thsi shit
+	//		"model_ypos"	"20"
+	//		"model_tall"	"50"		
 				"itemmodelpanel"
 			{
 			"allow_rot"				"0"
@@ -1087,6 +1136,29 @@
 						xpos 100
 						ypos 20
 						
+					}						"namelabel"
+					{
+						ControlName cexlabel
+						fieldName namelabel
+						 "proportionaltoparent"    "1"
+						zpos "-50"
+						"wide" "f0"
+						bgcolor_override "21 21 21 250"
+					}				
+					"attriblabel"
+					{		fieldName "attriblabel"
+							ControlName "cexlabel"
+						"xpos" "00"
+						 "proportionaltoparent"    "1"
+						"center_text" "1"
+						"text_center" "1"
+						"centerwrap"	"1" // this one works
+						"textAlignment" "center"
+						//border "Black"
+					//	"wide" "f0"
+						bgcolor_override "21 21 21 250"
+						pin_to_sibling "attriblabelpinner"
+
 					}						
 					"paint_icon"
 					{
@@ -1134,7 +1206,7 @@
 			"force_use_model"		"1"
 			"allow_rot"							"0"
 			}			
-			"wide" "80"
+			"wide" "120"
 			pin_to_sibling "presetpinnermodelpanel3"
 
 			"maincontentscontainer"
@@ -1153,15 +1225,25 @@
 						ypos 20
 						
 					}						
-
+					"namelabel"
+					{
+						ControlName cexlabel
+						fieldName namelabel
+						 "proportionaltoparent"    "1"
+						//border "Black"
+						"wide" "f0"
+						bgcolor_override "21 21 21 150"
+					}
 											
 					"is_strange_icon"
 					{
+						ControlName "imagepanel"
 						tall 20
-						"wide" "20"
+						"wide" "o1"
 						xpos 236
 						ypos 20
 						scaleimage 1
+					//	image "replay/thumbnails/spray_20"
 					//		pin_to_sibling strange_pin
 					}					
 					"is_unusual_icon"
@@ -1176,51 +1258,155 @@
 				}
 
 			}	
-			"modelpanel4"
+			"modelpanel4" // spoy sapper
 			{			
 			"wide" "63"
-			}
-			"modelpanel5"
+			//"tall" "999"
+			pin_to_sibling "Spywatch3"
+					"pin_corner_to_sibling"					"PIN_TOPRIGHT"
+		"pin_to_sibling_corner"					"PIN_TOPLEFT"			
+			}	
+			"modelpanel5" // pda
 			{			
-			"wide" "63"
+			"wide" "70"
+			//"tall" "150"
+			pin_to_sibling "Spywatch2"
+		
 			}						
 			"modelpanel6"	//spy watch
 			{		
 			"wide" "63"
+			pin_to_sibling "Spywatch"
+					"pin_corner_to_sibling"					"PIN_TOPRIGHT"
+		"pin_to_sibling_corner"					"PIN_TOPLEFT"				
 			}			
 			"modelpanel7" //loadout slot 1 / hat slot 1
 			{			
-			"text_ypos"			"255"//"52"
+			"text_ypos"			"5"//"52"
 			"text_center"		"1"
-			"name_only"			"0"
-			"wide" "80"
+			"name_only"			"1"
+			"wide" "120"
+						// 1 hour trying to find thsi shit
+			"model_ypos"	"20"
+			"model_tall"	"50"
+			pin_to_sibling "presetpinnermodelpanel7"
+					"pin_corner_to_sibling"					"PIN_TOPRIGHT"
+		"pin_to_sibling_corner"					"PIN_TOPLEFT"	
+					"maincontentscontainer"
+				{
+					"namelabel"
+					{
+						ControlName cexlabel
+						fieldName namelabel
+						 "proportionaltoparent"    "1"
+						 zpos "-55"
+						//border "Black"
+						"wide" "f0"
+						bgcolor_override "21 21 21 250"
+					}
+				}	
 			}
 			"modelpanel8"
-			{			
-			"wide" "80"
+			{			"text_ypos"			"5"//"52"
+			"text_center"		"1"
+			"name_only"			"1"
+			"wide" "120" 			"model_ypos"	"15"
+			"model_tall"	"50"
+			pin_to_sibling "presetpinnermodelpanel8"	
+							"maincontentscontainer"
+				{
+					"namelabel"
+					{
+						ControlName cexlabel
+						fieldName namelabel
+						 "proportionaltoparent"    "1"
+						  zpos "-55"
+						//border "Black"
+						"wide" "f0"
+						bgcolor_override "21 21 21 250"
+					}
+				}		
 			}			
-			"modelpanel9" // action slot / battery canteen
+			"modelpanel9" // action slot / battery canteen "inventory_image_type"      "1"
 			{
 
-			"wide" "80"
+			"wide" "120"
+		bgcolor_override "21 21 21 150"
+			"tall" "272"
+			// 1 hour trying to find thsi shit
+			"model_ypos"	"5"
+			"model_tall"	"70"
+			pin_to_sibling "canteenpinner"
+			"proportionaltoparent"    "1"
+					"itemmodelpanel"
+					{
+					model_rotate_yaw_speed	0
 
-						"test"							
-			{   "ControlName"    "editablePanel"
-			"wide"            "80"  "tall"            "o1" 		 "proportionaltoparent"    "1"
-			fieldName "test"
-    		"xpos"            "0"
-   			"ypos"            "0" 
-			zpos -5 
-			bgcolor_override "blank"
-			mouseinputenabled 0
+					"use_particle"			"0"	
+					"use_item_rendertarget" "0"	
+					"force_use_model"		"0"
+					"allow_rot"				"0"
+					}	
+					"attriblabelpinner"
+					{
+						fieldName "attriblabelpinner"
+						ControlName "editablepanel"
+						"xpos" "-50"
+						"wide" "1"
+						"tall" "1"
+					}
+					"maincontentscontainer"
+				{
+					"namelabel"
+					{
 
-			}
+						 "proportionaltoparent"    "1"
+						
+						//border "Black"
+						"wide" "f0"
+						bgcolor_override "21 21 21 210"
+					}
+					"attriblabel"
+					{		fieldName "attriblabel"
+							ControlName "cexlabel"
+						"xpos" "00"
+						 "proportionaltoparent"    "1"
+						"center_text" "1"
+						"text_center" "1"
+						"centerwrap"	"1" // this one works
+						"textAlignment" "center"
+						//border "Black"
+					//	"wide" "f0"
+						bgcolor_override "21 21 21 250"
+						pin_to_sibling "attriblabelpinner"
 
-							
+					}		
+			
+
+				}
 			}
 			"modelpanel10"
-			{			
-			"wide" "80"
+			{						"text_ypos"			"5"//"52"
+			"text_center"		"1"
+			"name_only"			"1"
+			"wide" "120"
+						// 1 hour trying to find thsi shit
+			"model_ypos"	"20"
+			"model_tall"	"50"
+					pin_to_sibling "presetpinnermodelpanel10"
+			"wide" "120" 					"maincontentscontainer"
+				{
+					"namelabel"
+					{
+						ControlName cexlabel
+						fieldName namelabel
+						 "proportionaltoparent"    "1"
+						  zpos "-55"
+						//border "Black"
+						"wide" "f0"
+						bgcolor_override "21 21 21 250"
+					}
+				}
 			}	
 
 
@@ -1231,17 +1417,17 @@
 			}		
 					"modelpanel12"
 			{			
-		//	"wide" "80"
+		//	"wide" "120"
 			pin_to_sibling "presetpinnermodelpanel12"
 			}	
 					"modelpanel13"
 			{			
-		//	"wide" "80"
+		//	"wide" "120"
 			pin_to_sibling "presetpinnermodelpanel13"
 			}	
 						"modelpanel14"
 			{			
-			"wide" "80"
+			"wide" "120"
 			pin_to_sibling "presetpinnermodelpanel14"
 				"test"							
 				{   "ControlName"    "editablePanel""wide"            "f0"  "tall"            "f0" 		 "proportionaltoparent"    "1"
@@ -1289,26 +1475,25 @@
 			}	
 						"modelpanel15"
 			{			
-			"wide" "80"
+			"wide" "120"
 
 			}		
 						"modelpanel16"
 			{			
-			"wide" "80"
+			"wide" "120"
 			
 			}
 						"modelpanel17"
 			{			
-			"wide" "80"
+			"wide" "120"
 			
 			}		
 						"modelpanel18"
 			{			
-			"wide" "80"
+			"wide" "120"
 			
-			}												
-		}
-
+			}				    
+        }
 		"itemoptionpanels_kv"
 		{
 			"ControlName"	"CExButton"
@@ -1316,7 +1501,7 @@
 			"ypos"			"0"
 			"zpos"			"1"
 			"wide"			"14"
-			"tall"			"14"
+			"tall"			"78"
 			"visible"		"0"
 			"enabled"		"1"
 			"labelText"		"¦"
@@ -1324,13 +1509,28 @@
 			"textAlignment"	"center"
 			"default"		"1"
 			textinsetx -2
-			paintBackground 0
-			border_default GrayDialogBorder
-			border_armed "blumaterial"
-			
-			
-		}
-	}
+			proportionaltoparent "1"
+			paintBackground 1
+            "defaultbgcolor_override"   "FragPanelTransparentDark40"
+            "armedbgcolor_override"     "FragPanelTransparentDark60"
+            "defaultfgcolor_override"   "FragNeutral100"
+            "armedfgcolor_override"     "FragNeutral100"			
+			pin_to_sibling "pinnermodel"
+			"pin_corner_to_sibling"         "1"
+        	"pin_to_sibling_corner"         "3" 
+		}      
+		"pinnermodel"
+		{
+			"ControlName"	"editablepanel"
+			"xpos"			"0-p0.015"
+			"ypos"			"28"
+			"zpos"			"1"
+			"wide"			"p0.01"
+			"tall"			"22"
+			proportionaltoparent "1"
+			"bgcolor_override" "0 0 0 250"
+		}   		
+    }
 	"BottomLeftBG"
 	{
 		"ControlName"								"EditablePanel"

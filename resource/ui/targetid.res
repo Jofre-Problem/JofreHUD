@@ -386,7 +386,7 @@
 	{
 		"xpos"			"0"
 		"ypos"			"0"
-		"wide"			"634"
+		"wide"			"p0.7"
 		"tall"			"1500"
 		"visible"		"0"
 		"enabled"		"0"	

@@ -1,5 +1,33 @@
 "x"
 {
+	"InspectAnchor"
+	{
+		"ControlName"               "EditablePanel"
+		"fieldName"                 "InspectAnchor"
+		"xpos"                      "rs1-cs-0.5+p0.2"
+		"ypos"                      "rs1-230"
+		"zpos"                      "7"
+		"wide"                      "1"
+		"tall"                      "1"
+		"visible"                   "0"
+		"enabled"                   "1"
+		"bgcolor_override"          "blue"
+	}
+	"HudInspectPanel"
+	{
+		"fieldName"                     "HudInspectPanel"
+		"visible"                       "0"
+		"enabled"                       "1"
+		"xpos"                          "0"
+		"ypos"                          "0"
+		"zpos"                          "10"
+		"wide"                          "110"
+		"tall"                          "240"
+		"pin_to_sibling"                "InspectAnchor"
+		"pin_corner_to_sibling"         "PIN_BOTTOMRIGHT"
+		"pin_to_sibling_corner"         "PIN_BOTTOMRIGHT"
+	}
+
 	HudPlayerStatus // player health - class
 	{
 		"fieldName" "HudPlayerStatus"
@@ -64,7 +92,8 @@
 
 		"xpos"		"cs-0.5"
 		"ypos"		"285"
-		"wide"	 	"f0"
+		"wide"	 	"640"
+		zpos "888"
 		"tall"	 	"70"
 		"priority"	"40"
 		"bgcolor_override" "Blank"
@@ -582,14 +611,6 @@
 	
 		"fade_in_time"			"0.06"
 		"fade_out_time"			"0.5"
-	}
-	HudInspectPanel
-	{
-		"xpos"					"r130"
-		"ypos"					"rs1"
-		"zpos"					"10"
-		"wide"					"120"
-		"tall"					"f0"
 	}
 	ArenaWinPanel
 	{	

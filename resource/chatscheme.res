@@ -88,14 +88,14 @@ Scheme
 			"4"
 			{
 				"name"		"hwnjofre1"
-				"tall"		"22"
+				"tall"		"18"
 				"yres"		"1600 6000"
 				"antialias"		"1"
 			}
 			"5"
 			{
 				"name"		"hwnjofre1"
-				"tall"		"55"
+				"tall"		"40"
 				"yres"		"0 10000"
 				"antialias"		"1"
 			}							

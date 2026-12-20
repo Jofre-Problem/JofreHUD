@@ -2,9 +2,30 @@
 	#base 	"ui3/spectator_main.res"
 "Resource/UI/Spectator.res"
 { 
-	"itempanel"
+	"inspectanchor"
 	{
-		border "FP_ButtonDefault"
+      "ControlName"               "EditablePanel"
+      "fieldName"                 "inspectanchor"
+      "xpos"                      "-40+0+p0"
+      "ypos"                      "0"
+
+
+	  // From top to desgloze dynamico hacia abajo -> 0+p1 for xpos ypos
+
+
+      "zpos"                      "7"
+      "wide"                      "40"
+      "tall"                      "1"
+      "visible"                   "1"
+      "enabled"                   "1"
+      "bgcolor_override"          "blue"  ProportionalToParent "0"
+	}
+  	"itempanel"
+	{	
+	//	wide "280"
+		border "FP_ButtonDefault"  ProportionalToParent "0"
+     //	"pin_to_sibling"                "inspectanchor"
+	//	"pin_corner_to_sibling"         "PIN_BOTTOMRIGHT"      	"pin_to_sibling_corner"         "PIN_BOTTOMRIGHT"
 	}	
 	"Spectator" 
 	{
