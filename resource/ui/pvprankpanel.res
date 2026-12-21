@@ -94,7 +94,7 @@
 				"xpos"		"cs-0.5"
 				"ypos"		"rs1"
 				"wide"		"f0"
-				"tall"		"14"
+				"tall"		"18"
 				"proportionaltoparent"		"1"
 
 				"CurrentXPLabel"
@@ -167,9 +167,9 @@
 						"ControlName"		"ContinuousProgressBar"
 						"fieldName"		"ContinuousProgressBar"
 						"xpos"		"0"
-						"ypos"		"0"
+						"ypos"		"rs1"
 						"wide"		"f0"
-						"tall"		"10"
+						"tall"		"19"
 						"proportionaltoparent"	"1"
 						"progress"		"0"
 

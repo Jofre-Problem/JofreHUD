@@ -2,9 +2,48 @@
 #base "ui2/bgv3.res"
 #base "ui3/charinfo_extended.res"
 #base "econ/store/armorypanel.res"
+#base "ui2/leadbg.res"
 "Resource/UI/CharInfoLoadoutSu0bPanel.res"
 {
-
+	"backgroundeffect"
+	{
+		"zpos"			"-141"
+	}			
+	"newadbg"
+	{ 
+		mouseInputEnabled "1"
+		"items"
+		{
+			"0"
+			{					
+				"Test2"
+				{
+					"ControlName"	"ImagePanel"
+					"xpos"			"0"
+					"ypos"			"0"
+					"wide"			"p1"
+					"tall"			"p1"
+					"visible"		"1"
+					"proportionaltoparent"	"1"
+					"fillcolor" "Fragpaneltransparentdark60"
+				}	
+			}
+			"1"
+			{					
+				"Test2"
+				{
+					"ControlName"	"ImagePanel"
+					"xpos"			"0"
+					"ypos"			"0"
+					"wide"			"p1"
+					"tall"			"p1"
+					"visible"		"1"
+					"proportionaltoparent"	"1"
+					"fillcolor" "Fragpaneltransparentdark60"
+				}	
+			}			
+		}	
+	}	
 		"details3"
 		{
 			"ControlName"	"EditablePanel"
@@ -85,7 +124,7 @@
 			"xpos"			"120"
 			"ypos"			"45"
 			"zpos"			"1"		
-			"wide"			"400"//"p0.852" //260 wide
+			"wide"			"320"//"p0.852" //260 wide
 			"tall"			"224"
 			"visible"		"1"
 			"enabled"		"1"
@@ -101,7 +140,7 @@
 			"xpos"			"rs1-7"
 			"ypos"			"45"
 			"zpos"			"1"		
-			"wide"			"p0.3775"//"p0.852" //260 wide
+			"wide"			"320"//"p0.852" //260 wide
 			"tall"			"224"
 		"visible"		"1"
 		"zpos" "1"
@@ -1511,12 +1550,12 @@
 			"xpos"			"0"
 			"ypos"			"0"
 			"zpos"			"15"		
-			"wide"			"f0" //260 wide
+			"wide"			"120" //260 wide
 			"tall"			"f0"
 			"visible"		"1"
 			"enabled"		"1"
 			"paintbackground"	"1"
-			"bgcolor_override"	"32 40 51 255"
+			"bgcolor_override"	"32 40 51 1"
 		}						
 			"logo"
 			{
@@ -2680,34 +2719,6 @@
 
 
 
-			"bbbbbb"
-		{
-			"ControlName"	"EditablePanel"
-			"fieldName"		"bbbbbb"
-			"xpos"			"0"
-			"ypos"			"0"
-			"zpos"			"-5"		
-			"wide"			"f0"
-			"tall"			"f0"
-			"visible"		"1"
-			"enabled"		"1"
-			"paintbackground"	"1"
-			"bgcolor_override"	"17 22 26 255"
-		}	
-				"bbbbbb2"
-		{
-			"ControlName"	"EditablePanel"
-			"fieldName"		"bbbbbb2"
-			"xpos"			"0"
-			"ypos"			"0"
-			"zpos"			"5"		
-			"wide"			"f0"
-			"tall"			"16"
-			"visible"		"1"
-			"enabled"		"1"
-			"paintbackground"	"1"
-			"bgcolor_override"	"0 0 0 255"
-		}	
 				"line1"
 		{
 			"ControlName"	"EditablePanel"
@@ -2862,18 +2873,6 @@
 				
 
 
-	"bg"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"bg"
-		"xpos"			"0"
-		"ypos"			"0"
-		"zpos"			"-1200"
-		"wide"			"f0"
-		"tall"			"f0"
-		"fillcolor"	"16 16 16 255"
-		"mouseinputenabled"	"0"
-	}		
 	// can't change pos, width, height
 	"CharInfoLoadoutSubPanel"
 	{

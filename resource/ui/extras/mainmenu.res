@@ -11260,7 +11260,7 @@
                                     "controlname"                                   "imagepanel"
                                     "fieldname"                                   "classic"
                                     "xpos"                                   "0"
-                                    "ypos"                                   "0"
+                                    "ypos"                                   "20"
                                     "wide"                                  "40"
                                     "tall"                                   "o1"
                                     "proportionaltoparent"                                   "1"
@@ -11277,9 +11277,9 @@
                                 "tall"                             "20"
                                 "proportionaltoparent"                            "1"
                                 "mouseinputenabled"                            "0"
-                            "labeltext"                           "Crouch Jump (Spacebar)"
+                            "labeltext"                           "Classic Script"
                                 "font"                          "HudFontMediumSmallSecondary"
-                                "fgcolor_override"                              "ItemAttribLevel"
+                                "fgcolor_override"                              "Fragaccent100"
          
                             }
                             "profilebutton" {
@@ -11293,7 +11293,7 @@
 								"actionsignallevel" "9"
 								defaultbgcolor_override "TransparentBlack"
                                 "labeltext"                            ""
-                               "command"   "engine bind space +crouchjump"
+                               "command"   "engine exec +classic; play hl1/fvox/activated.wav"
 							     
                                  
                                 
@@ -11325,7 +11325,7 @@
 								defaultbgcolor_override "TransparentBlack"
                                 "labeltext"                            "ɡ"
                                 "font" "itemfontnamesmall"
-                               "command"   "engine bind space +jump"
+                               "command"   "engine bind mouse1 +attack; play hl1/fvox/deactivated.wav"
 							     
                                  
                                 

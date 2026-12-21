@@ -1,10 +1,9 @@
-
-
 #base "ui2/bgv2.res"
 //	#base "ui2/leadbg.res"
 #base "buymenu.res"
 "x"
 {		
+
 	"classimageoutline3"
 	{
 		"ControlName"	"imagePanel"
@@ -53,7 +52,7 @@
 		"ZPos"										"-1"
 		"Wide"										"f0"
 		"Tall"										"400"
-		"Visible"									"1"
+		"Visible"									"0"
 		"Enabled"									"1"
 		"ProportionalToParent"						"1"
 		"PaintBorder"								"0"
@@ -195,6 +194,9 @@
 	}
 	"ADContainerTest"
 	{
+		"wide" "f0"
+		"tall" "f0"
+		zpos "-1"
 		"AdsContainer"
 		{
 			tall f0
@@ -298,7 +300,7 @@
 		"ControlName"	"CExLabel"
 		"fieldName"		"PassiveAttribsLabel"
 		"font"			"jofrebold8" 
-		"xpos"			"rs1-60"
+		"xpos"			"cs-0.5+80"
 		"ypos"			"rs1"
 		"zpos"			"0"	
 		"wide"			"270"
@@ -794,8 +796,8 @@
         "infocus_bgcolor_override"          "0 0 0 255"
         "outoffocus_bgcolor_override"       "0 0 0 255"
 			
-        "item_xpos_offcenter_a"             "0"
-        "item_xpos_offcenter_b"             "0"
+        "item_xpos_offcenter_a"             "50"
+        "item_xpos_offcenter_b"             "50"
         "item_mod_wide"                     "0"
         "item_ydelta"                       "80"
         "item_ypos"                         "40"
@@ -892,8 +894,8 @@
 			}	
 			"canteenpinner"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
 			fieldName "canteenpinner"
-    		"xpos"            "cs-0.5+p0.01"
-   			"ypos"            "0+p0.8" 
+    		"xpos"            "rs1+242"
+   			"ypos"            "0+p0.774" 
 			}			
 			"presetpinnermodelpanel10"							{   "ControlName"    "editablePanel""wide"            "0"  "tall"            "0" 		 "proportionaltoparent"    "1"
 			fieldName "presetpinnermodelpanel10"
@@ -980,7 +982,7 @@
 						ControlName cexlabel
 						fieldName namelabel
 						 "proportionaltoparent"    "1"
-						zpos "-55"
+						zpos "1"
 						"wide" "f0"
 						bgcolor_override "21 21 21 250"
 					}
@@ -1299,7 +1301,7 @@
 						ControlName cexlabel
 						fieldName namelabel
 						 "proportionaltoparent"    "1"
-						 zpos "-55"
+						 zpos "1"
 						//border "Black"
 						"wide" "f0"
 						bgcolor_override "21 21 21 250"
@@ -1320,7 +1322,7 @@
 						ControlName cexlabel
 						fieldName namelabel
 						 "proportionaltoparent"    "1"
-						  zpos "-55"
+						  zpos "1"
 						//border "Black"
 						"wide" "f0"
 						bgcolor_override "21 21 21 250"
@@ -1332,10 +1334,10 @@
 
 			"wide" "120"
 		bgcolor_override "21 21 21 150"
-			"tall" "272"
+			"tall" "238"
 			// 1 hour trying to find thsi shit
 			"model_ypos"	"5"
-			"model_tall"	"70"
+			"model_tall"	"50"
 			pin_to_sibling "canteenpinner"
 			"proportionaltoparent"    "1"
 					"itemmodelpanel"
@@ -1401,7 +1403,7 @@
 						ControlName cexlabel
 						fieldName namelabel
 						 "proportionaltoparent"    "1"
-						  zpos "-55"
+						  zpos "1"
 						//border "Black"
 						"wide" "f0"
 						bgcolor_override "21 21 21 250"
@@ -1522,7 +1524,7 @@
 		"pinnermodel"
 		{
 			"ControlName"	"editablepanel"
-			"xpos"			"0-p0.015"
+			"xpos"			"0-p0.07"
 			"ypos"			"28"
 			"zpos"			"1"
 			"wide"			"p0.01"
@@ -1563,46 +1565,43 @@
 				
 		"model"
 		{
+			"force_pos"	"1"
+
 			"angles_x" "0"
-			"angles_y" "230"
+			"angles_y" "170"
 			"angles_z" "0"
-			"origin_x" "180"    //closer-farther
-			"origin_y" "40"		//right-left
-			"origin_z" "-46"
-			"frame_origin_x"	"260"
+				"origin_x"		"180"
+				"origin_y"		"10"
+				"origin_z"		"-43"
+			"frame_origin_x"	"0"
 			"frame_origin_y"	"0"
-			"frame_origin_z"	"-42"
+			"frame_origin_z"	"0"
 			"spotlight" "1"
-			"model_wide"	"300"
-			"frame_wide"	"400"
-
-			//origin_x 				450	// distance
-			//origin_y 				50		// horizontal
-			//origin_z 				-50	// vertical -55
-
+		
+			"modelname"		""
 		}
 	}
-				"ControlName"			"EditablePanel"
-		"SideBar1"
-			{
+	
+	"SideBar1"
+	{
 				"ControlName"			"CScrollableList"
 				"fieldName"					"SideBar1"
 				"xpos"						"0"
 				"ypos"						"0"
-				"zpos"						"-2"
+				"zpos"						"-1"
 		"wide"			"p1"
 		"tall"			"480"
 				"proportionaltoparent"		"1"
 				"bgcolor_override"			"blank"
 
-								"ScrollBar"
+				"ScrollBar"
 				{
 					"ControlName"	"Scrollbar"
 					"FieldName"		"ScrollBar"
-					"xpos"			"rs1"
+					"xpos"			"rs1-2"
 					ypos 66
 					"tall"			"342"
-					"wide"			"9" // This gets slammed from client schme.  GG.
+					"wide"			"12" // This gets slammed from client schme.  GG.
 					"zpos"			"1000"
 					"nobuttons"		"1"
 					"proportionaltoparent"	"1"
@@ -1654,8 +1653,8 @@
 		"wide"							"50"
 		"tall"							"20"
 		"visible"		"1"
-		"zpos" "9999"
-
+		"zpos" "1000"
+		bgcolor_override "blank"
 		"items"
 		{
 			"0"
@@ -1664,7 +1663,7 @@
 				"show_market"	"0"
 				"present_time"	"5.0"
 			"mouse2"
-	{
+			{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"mouse2"
 		"xpos"			"5"
@@ -1676,7 +1675,7 @@
 		"enabled"		"1"
 		"image"			"replay\thumbnails\yakuza/mouse2"
 		"scaleImage"	"1"
-	}	
+			}	
 		"mouse2label"
 		{
 			"ControlName"		"CExLabel"
@@ -1864,7 +1863,8 @@
 
 				"ScrollableItemText"	{"wide"	"0"	}
 			}		
-	}	}			
+			}	
+		}			
 
 		"TitleScreenRain2" 
 		{
@@ -1875,7 +1875,7 @@
 			"zpos"			"-100"
 			"wide"			"p1"
 			"tall"			"p1.5"
-			"visible"		"0"
+			"visible"		"1"
 			"proportionaltoparent"	"1"
 
 			"ParticleEffects"
@@ -1958,8 +1958,8 @@
 "presetpinner"
 {
     "ControlName"    "Panel"
-    "xpos"            "p+0.454-p0.001+27"
-	ypos "69"
+    "xpos"            "cs-0.5-40"
+	ypos "95"
     "wide"            "0"
     "tall"            "0"
     "proportionaltoparent"    "1"
