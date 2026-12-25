@@ -1501,7 +1501,7 @@
 			"ControlName"	"CExButton"
 			"xpos"			"0"
 			"ypos"			"0"
-			"zpos"			"1"
+			"zpos"			"11"
 			"wide"			"14"
 			"tall"			"78"
 			"visible"		"0"
@@ -1554,7 +1554,7 @@
 
 		xpos							0
 		ypos							0
-		zpos							-1
+		zpos							1
 		wide							p0.5		// without side bars
 		tall							480
 		proportionaltoparent		1

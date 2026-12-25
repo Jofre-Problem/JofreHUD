@@ -58,47 +58,51 @@ Scheme
 		"ChatFont"
 		{
 			"isproportional" "only"
-			"1"
-			{
-				"name"			"hwnjofre1"
-			//	"tall"		"12"
-				"weight"	"0"
-				"yres"		"480 1023"
-			//	"dropshadow"	"1"
-				"antialias"		"1"
-			}
-			"2" // this one
-			{
-				"name"		"hwnjofre1"
-				"tall"		"18"
-				"weight"	"0"
-				"yres"		"1024 1199"
-			//	"dropshadow"	"1"
-				"antialias"		"1"
-			}
-			"3"
-			{
-				"name"		"hwnjofre1"
-				"tall"		"14"
-				"weight"	"0"
-
-			//	"dropshadow"	"1"
-				"antialias"		"1"
-			}
-			"4"
-			{
-				"name"		"hwnjofre1"
-				"tall"		"18"
-				"yres"		"1600 6000"
-				"antialias"		"1"
-			}
-			"5"
-			{
-				"name"		"hwnjofre1"
-				"tall"		"40"
-				"yres"		"0 10000"
-				"antialias"		"1"
-			}							
+            "1"
+            {
+                "name"              "hwnjofre1"
+                "tall"              "12"
+                "weight"            "500"
+                "yres"              "480 599"
+                "dropshadow"        "0"
+                "antialias"         "1"
+            }
+            "2"
+            {
+                "name"              "hwnjofre1"
+                "tall"              "14"
+                "weight"            "500"
+                "yres"              "600 767"
+                "dropshadow"        "0"
+                "antialias"         "1"
+            }
+            "3"
+            {
+                "name"              "hwnjofre1"
+                "tall"              "16"
+                "weight"            "500"
+                "yres"              "768 1023"
+                "dropshadow"        "0"
+                "antialias"         "1"
+            }
+            "4"
+            {
+                "name"              "hwnjofre1"
+                "tall"              "17"
+                "weight"            "500"
+                "yres"              "1024 1199"
+                "dropshadow"        "0"
+                "antialias"         "1"
+            }
+            "5"
+            {
+                "name"              "hwnjofre1"
+                "tall"              "26"
+                "weight"            "500"
+                "yres"              "1200 10000"
+                "dropshadow"        "0"
+                "antialias"         "1"
+            }						
 		}	
 		"Default"
 		{

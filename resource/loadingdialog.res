@@ -56,7 +56,7 @@
 		"ypos"		"0"
 		"zpos"		"51"
 		"wide"		"f0"
-		"tall"		"26"
+		"tall"		"20"
 		"textAlignment"		"center"
 		"fgcolor_override"	"215 215 215 255"
 		"font"		"default"
